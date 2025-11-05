@@ -1,0 +1,8 @@
+streamlit
+torch
+torchvision
+numpy
+matplotlib
+opencv-python-headless
+tqdm
+detectron2
