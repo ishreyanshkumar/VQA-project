@@ -44,7 +44,7 @@ async def generate_llm_summary(question, vqa_answer, top5_predictions, explanati
 
     # --- Gemini API Call ---
     # NOTE: Keep apiKey empty for Canvas environment. If running locally, you must provide your key here.
-    apiKey = "AIzaSyDi99tLZ-w_8om3mYrjDMa45E9XXMtj5ag" 
+    apiKey = "" 
     apiUrl = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key={apiKey}"
 
     payload = {
