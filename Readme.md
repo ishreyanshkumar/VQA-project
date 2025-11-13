@@ -41,8 +41,8 @@ vqa-llm-project/
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone <your-repo-url>
-cd vqa-llm-project
+git clone <this-repo-url>
+cd VQA-project
 ```
 
 ---
@@ -73,10 +73,6 @@ Install the required Python packages:
 pip install -r requirements.txt
 ```
 
-> **Important:**  
-> `torch`, `torchvision`, and `detectron2` can be tricky to install.  
-> The `requirements.txt` provides the standard package names, but you may need to install **platform-specific versions** (e.g., with CUDA support) manually.
-
 📘 **Follow the official installation guides:**
 - [PyTorch Installation](https://pytorch.org/get-started/locally/)
 - [Detectron2 Installation](https://detectron2.readthedocs.io/en/latest/tutorials/install.html)
@@ -103,7 +99,7 @@ You must add your **pre-trained models and config files** to the correct directo
 - **Path:** `configs/detectron_config.yaml`
 
 #### 🗂 Vocabulary Mappings
-- **File:** `vocab_mappings.json` (from your training notebook)  
+- **File:** `vocab_mappings.json` (from the training notebook)  
 - **Action:** Place this file in the `static/` directory  
 - **Path:** `static/vocab_mappings.json`
 
@@ -113,9 +109,8 @@ You must add your **pre-trained models and config files** to the correct directo
 
 | File | Description | Download Link |
 |------|--------------|---------------|
-| `vqa_model.pth` | VQA Model Weights | [Add your download link here] |
-| `detectron_model.pkl` | Detectron2 Weights | [Add your download link here] |
-| `detectron_config.yaml` | Detectron2 Config | [Add your download link here] |
+| `vqa_model.pth` | VQA Model Weights | [https://drive.google.com/file/d/1Dmc-azjLLQ0FafaNC42-zub6T9MgcD4T/view?usp=sharing] |
+| `detectron_model.pkl` | Detectron2 Weights | [https://drive.google.com/file/d/13EGhiW7Ri3w64lH_vtr5AaKtPXND_9qn/view?usp=drive_link] |
 
 ---
 
@@ -143,19 +138,3 @@ A browser window should open automatically, pointing to your **local app**.
 | 💬 LLM Summary | Gemini LLM generates a natural-language summary |
 
 ---
-
-## 📜 License
-This project is released under the **MIT License**.  
-Feel free to modify and use it for research or educational purposes.
-
----
-
-## 🤝 Contributing
-Pull requests are welcome!  
-For major changes, please open an issue first to discuss what you would like to change.
-
----
-
-## 📧 Contact
-For questions or feedback, contact:  
-**[Your Name]** – [your.email@example.com]
